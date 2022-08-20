@@ -1,9 +1,9 @@
 
-#Check if the player is injured
-   [Boolean](http://www.google.com/search?hl=en&q=allinurl%3Adocs.oracle.com+javase+docs+api+boolean) isDowned = ReviveMeAPI.hasDowned(player);
+    #Check if the player is injured
+    Boolean isDowned = ReviveMeAPI.hasDowned(player);
 
     #check if the player is reviving someone
-    [Boolean](http://www.google.com/search?hl=en&q=allinurl%3Adocs.oracle.com+javase+docs+api+boolean) isReliver = ReviveMeAPI.isReliver(player);
+    Boolean  isReliver = ReviveMeAPI.isReliver(player);
  
     #get injured player by reliver
     DownedPlayer downed = ReviveMeAPI.getDownedPlayerByReliver(player);
@@ -18,7 +18,7 @@
     ReviveMeAPI.downPlayer(player);
  
     #set down to player
-   ReviveMeAPI.downPlayer(player, DamageCause.FALL);
+    ReviveMeAPI.downPlayer(player, DamageCause.FALL);
  
     #set down to player
     ReviveMeAPI.downPlayer(player, player);
@@ -26,8 +26,7 @@
     #set down to player
     ReviveMeAPI.downPlayer(player, DamageCause.ENTITY_ATTACK, player);
 
-
-@EventHandler
+    @EventHandler
     public void onPlayerDowned(PlayerDownedEvent event) {
         #code this
     }
